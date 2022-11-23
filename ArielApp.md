@@ -1,0 +1,1 @@
+Bem-vindo a documentação do Aplicativo Ariel, aqui serão detalhadas todas as funcionalidades implementadas até o momento.
